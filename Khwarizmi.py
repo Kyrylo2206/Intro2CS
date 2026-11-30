@@ -1,8 +1,12 @@
-words = 100
-days = 0
-while words < 1000:
-    forgotten = words * 0.02
-    words = words - forgotten + 30
-    days += 1
-print("Days needed", days)
-print("Words learned", round(words, 1))
+prices = [2, 6, 3.5, 45, 19.2, 4.1]
+total = 0
+expensive = 0
+for price in prices:
+    print("Price", price)
+    total = total + price
+    if price > 10:
+        expensive += 1
+average = total/len(prices)
+print("Total", total)
+print("Average", average)
+print("Prices above 10", expensive)
